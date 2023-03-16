@@ -1,5 +1,7 @@
 Добро пожаловать в skypro-ads-online wiki!
 
+## ТЗ проекта
+[[ТЗ проекта]]
 ## notion.so
 [Ссылка на notion проекта](https://clammy-dimple-1c5.notion.site/ea3080fbaf514767a0887746d47b6e7e?v=855f7433604a4a3bb8b5bb59bd5b34df)
 
